@@ -168,7 +168,7 @@ dsp run --scenarios dga \
 ### Suggested Talking Points
 
 - "두 단계 DGA 시뮬레이션: NXDOMAIN 버스트 후 일부 resolvable 도메인 — 실제 봇넷 C2 패턴과 유사합니다."
-- "모든 도메인은 `xdr.ooo` TLD 하에 생성되어 라벨 환경에서만 동작합니다."
+- "모든 도메인은 `isoc.ooo` TLD 하에 생성되어 라벨 환경에서만 동작합니다."
 
 ---
 

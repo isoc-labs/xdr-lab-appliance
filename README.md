@@ -10,8 +10,8 @@
 
 <p align="center">
   <strong>English</strong> · <a href="README.ko.md">한국어</a> ·
-  <a href="https://xdr.ooo/products/xdr-lab-appliance">XDR Lab Appliance</a> ·
-  <a href="https://xdr.ooo/products/stellar-appliance-cli">Stellar Appliance CLI</a>
+  <a href="https://isoc.ooo/products/xdr-lab-appliance">XDR Lab Appliance</a> ·
+  <a href="https://isoc.ooo/products/stellar-appliance-cli">Stellar Appliance CLI</a>
 </p>
 
 <p align="center">
@@ -23,8 +23,8 @@
 
 <p align="center">
   <strong>Product pages:</strong>
-  <a href="https://xdr.ooo/products/xdr-lab-appliance">XDR Lab Appliance</a> ·
-  <a href="https://xdr.ooo/products/stellar-appliance-cli">Stellar Appliance CLI</a>
+  <a href="https://isoc.ooo/products/xdr-lab-appliance">XDR Lab Appliance</a> ·
+  <a href="https://isoc.ooo/products/stellar-appliance-cli">Stellar Appliance CLI</a>
 </p>
 
 ---
@@ -87,7 +87,7 @@ The sensor capture interface is a dedicated mirror sink. Management and capture 
 Clone or enter the repository:
 
 ```bash
-git clone https://github.com/xdr-labs/xdr-lab-appliance.git
+git clone https://github.com/isoc-labs/xdr-lab-appliance.git
 cd xdr-lab-appliance
 source config/paths.sh
 
@@ -113,8 +113,8 @@ aella_cli lab status all
 
 For the product-facing guides:
 
-- **XDR Lab Appliance:** https://xdr.ooo/products/xdr-lab-appliance
-- **Stellar Appliance CLI:** https://xdr.ooo/products/stellar-appliance-cli
+- **XDR Lab Appliance:** https://isoc.ooo/products/xdr-lab-appliance
+- **Stellar Appliance CLI:** https://isoc.ooo/products/stellar-appliance-cli
 
 > Attack-simulation functions are intended only for isolated systems and environments you own or are explicitly authorized to test.
 

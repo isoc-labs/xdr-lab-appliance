@@ -10,8 +10,8 @@
 
 <p align="center">
   <a href="README.md">English</a> · <strong>한국어</strong> ·
-  <a href="https://xdr.ooo/products/xdr-lab-appliance">XDR Lab Appliance</a> ·
-  <a href="https://xdr.ooo/products/stellar-appliance-cli">Stellar Appliance CLI</a>
+  <a href="https://isoc.ooo/products/xdr-lab-appliance">XDR Lab Appliance</a> ·
+  <a href="https://isoc.ooo/products/stellar-appliance-cli">Stellar Appliance CLI</a>
 </p>
 
 <p align="center">
@@ -23,8 +23,8 @@
 
 <p align="center">
   <strong>제품 페이지:</strong>
-  <a href="https://xdr.ooo/products/xdr-lab-appliance">XDR Lab Appliance</a> ·
-  <a href="https://xdr.ooo/products/stellar-appliance-cli">Stellar Appliance CLI</a>
+  <a href="https://isoc.ooo/products/xdr-lab-appliance">XDR Lab Appliance</a> ·
+  <a href="https://isoc.ooo/products/stellar-appliance-cli">Stellar Appliance CLI</a>
 </p>
 
 ---
@@ -110,8 +110,8 @@ aella_cli lab status all
 
 ## 제품 문서
 
-- **XDR Lab Appliance:** https://xdr.ooo/products/xdr-lab-appliance
-- **Stellar Appliance CLI:** https://xdr.ooo/products/stellar-appliance-cli
+- **XDR Lab Appliance:** https://isoc.ooo/products/xdr-lab-appliance
+- **Stellar Appliance CLI:** https://isoc.ooo/products/stellar-appliance-cli
 - 전체 architecture, NAT/OVS, CALDERA, runbook, recovery reference: [README.md](README.md)
 
 Attack simulation 기능은 격리된 Lab 또는 사용자가 소유하거나 명시적으로 테스트 권한을 받은 환경에서만 사용합니다.
